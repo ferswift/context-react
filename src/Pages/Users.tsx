@@ -1,5 +1,6 @@
 import { useContext } from "react";
 import { UsersContext } from "../context/UsersContext";
+import { ProductsList } from "../components/ProductsList";
 
 export const Users = () => {
   const context = useContext(UsersContext);
@@ -34,6 +35,8 @@ export const Users = () => {
           {user.name} — {user.email}
         </p>
       ))}
+
+      <ProductsList />
     </div>
   );
 };
