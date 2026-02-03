@@ -1,14 +1,7 @@
-import { useContext } from "react";
-import { ProductsContext } from "../context/ProductsContext";
+import { useProducts } from "../hooks/useProducts";
 
 export const ProductsList = () => {
-  const context = useContext(ProductsContext);
-
-  if (!context) {
-    throw new Error("ProductsList must be used within a ProductsProvider");
-  }
-
-  const { products } = context;
+  const { products } = useProducts();
 
   return (
     <div>
